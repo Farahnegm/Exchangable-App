@@ -1,0 +1,17 @@
+E:\Exchangable App\Exchangable App.Application\bin\Debug\net8.0\Exchangable App.Application.deps.json
+E:\Exchangable App\Exchangable App.Application\bin\Debug\net8.0\Exchangable App.Application.runtimeconfig.json
+E:\Exchangable App\Exchangable App.Application\bin\Debug\net8.0\Exchangable App.Application.dll
+E:\Exchangable App\Exchangable App.Application\bin\Debug\net8.0\Exchangable App.Application.pdb
+E:\Exchangable App\Exchangable App.Application\bin\Debug\net8.0\Exchangable App.Domain.dll
+E:\Exchangable App\Exchangable App.Application\bin\Debug\net8.0\Exchangable App.Domain.pdb
+E:\Exchangable App\Exchangable App.Application\obj\Debug\net8.0\Exchangable App.Application.csproj.AssemblyReference.cache
+E:\Exchangable App\Exchangable App.Application\obj\Debug\net8.0\Exchangable App.Application.GeneratedMSBuildEditorConfig.editorconfig
+E:\Exchangable App\Exchangable App.Application\obj\Debug\net8.0\Exchangable App.Application.AssemblyInfoInputs.cache
+E:\Exchangable App\Exchangable App.Application\obj\Debug\net8.0\Exchangable App.Application.AssemblyInfo.cs
+E:\Exchangable App\Exchangable App.Application\obj\Debug\net8.0\Exchangable App.Application.csproj.CoreCompileInputs.cache
+E:\Exchangable App\Exchangable App.Application\obj\Debug\net8.0\Exchanga.7C629CC8.Up2Date
+E:\Exchangable App\Exchangable App.Application\obj\Debug\net8.0\Exchangable App.Application.dll
+E:\Exchangable App\Exchangable App.Application\obj\Debug\net8.0\refint\Exchangable App.Application.dll
+E:\Exchangable App\Exchangable App.Application\obj\Debug\net8.0\Exchangable App.Application.pdb
+E:\Exchangable App\Exchangable App.Application\obj\Debug\net8.0\Exchangable App.Application.genruntimeconfig.cache
+E:\Exchangable App\Exchangable App.Application\obj\Debug\net8.0\ref\Exchangable App.Application.dll

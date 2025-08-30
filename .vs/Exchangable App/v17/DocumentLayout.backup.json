@@ -1,0 +1,209 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\Exchangable App\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7586AA87-E141-485C-BF26-32A62934F514}|Exchangable App\\Exchangable App.csproj|e:\\exchangable app\\exchangable app\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7586AA87-E141-485C-BF26-32A62934F514}|Exchangable App\\Exchangable App.csproj|solutionrelative:exchangable app\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7586AA87-E141-485C-BF26-32A62934F514}|Exchangable App\\Exchangable App.csproj|e:\\exchangable app\\exchangable app\\controllers\\testcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7586AA87-E141-485C-BF26-32A62934F514}|Exchangable App\\Exchangable App.csproj|solutionrelative:exchangable app\\controllers\\testcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7586AA87-E141-485C-BF26-32A62934F514}|Exchangable App\\Exchangable App.csproj|e:\\exchangable app\\exchangable app\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7586AA87-E141-485C-BF26-32A62934F514}|Exchangable App\\Exchangable App.csproj|solutionrelative:exchangable app\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D569B74-38FA-4F5F-8EA1-88F6FACDE477}|Exchangable App.Infrastructure\\Exchangable App.Infrastructure.csproj|e:\\exchangable app\\exchangable app.infrastructure\\extensions\\servicecollectionextension.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0D569B74-38FA-4F5F-8EA1-88F6FACDE477}|Exchangable App.Infrastructure\\Exchangable App.Infrastructure.csproj|solutionrelative:exchangable app.infrastructure\\extensions\\servicecollectionextension.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D569B74-38FA-4F5F-8EA1-88F6FACDE477}|Exchangable App.Infrastructure\\Exchangable App.Infrastructure.csproj|e:\\exchangable app\\exchangable app.infrastructure\\persistence\\exchangabledbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0D569B74-38FA-4F5F-8EA1-88F6FACDE477}|Exchangable App.Infrastructure\\Exchangable App.Infrastructure.csproj|solutionrelative:exchangable app.infrastructure\\persistence\\exchangabledbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4F6BEF74-4E84-4B3B-927E-CDA02B43E8FC}|Exchangable App.Application\\Exchangable App.Application.csproj|e:\\exchangable app\\exchangable app.application\\validation\\uservalidation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4F6BEF74-4E84-4B3B-927E-CDA02B43E8FC}|Exchangable App.Application\\Exchangable App.Application.csproj|solutionrelative:exchangable app.application\\validation\\uservalidation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{126ADFA3-0DD5-4203-B05D-56A5083F2708}|Exchangable App.Domain\\Exchangable App.Domain.csproj|e:\\exchangable app\\exchangable app.domain\\entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{126ADFA3-0DD5-4203-B05D-56A5083F2708}|Exchangable App.Domain\\Exchangable App.Domain.csproj|solutionrelative:exchangable app.domain\\entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4F6BEF74-4E84-4B3B-927E-CDA02B43E8FC}|Exchangable App.Application\\Exchangable App.Application.csproj|e:\\exchangable app\\exchangable app.application\\interfaces\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4F6BEF74-4E84-4B3B-927E-CDA02B43E8FC}|Exchangable App.Application\\Exchangable App.Application.csproj|solutionrelative:exchangable app.application\\interfaces\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4F6BEF74-4E84-4B3B-927E-CDA02B43E8FC}|Exchangable App.Application\\Exchangable App.Application.csproj|e:\\exchangable app\\exchangable app.application\\dtos\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4F6BEF74-4E84-4B3B-927E-CDA02B43E8FC}|Exchangable App.Application\\Exchangable App.Application.csproj|solutionrelative:exchangable app.application\\dtos\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D569B74-38FA-4F5F-8EA1-88F6FACDE477}|Exchangable App.Infrastructure\\Exchangable App.Infrastructure.csproj|e:\\exchangable app\\exchangable app.infrastructure\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0D569B74-38FA-4F5F-8EA1-88F6FACDE477}|Exchangable App.Infrastructure\\Exchangable App.Infrastructure.csproj|solutionrelative:exchangable app.infrastructure\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4F6BEF74-4E84-4B3B-927E-CDA02B43E8FC}|Exchangable App.Application\\Exchangable App.Application.csproj|e:\\exchangable app\\exchangable app.application\\dtos\\registerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4F6BEF74-4E84-4B3B-927E-CDA02B43E8FC}|Exchangable App.Application\\Exchangable App.Application.csproj|solutionrelative:exchangable app.application\\dtos\\registerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "E:\\Exchangable App\\Exchangable App\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "Exchangable App\\Controllers\\AuthController.cs",
+              "ToolTip": "E:\\Exchangable App\\Exchangable App\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "Exchangable App\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-27T12:22:18.088Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "User.cs",
+              "DocumentMoniker": "E:\\Exchangable App\\Exchangable App.Domain\\Entities\\User.cs",
+              "RelativeDocumentMoniker": "Exchangable App.Domain\\Entities\\User.cs",
+              "ToolTip": "E:\\Exchangable App\\Exchangable App.Domain\\Entities\\User.cs",
+              "RelativeToolTip": "Exchangable App.Domain\\Entities\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-29T14:14:38.269Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "TestController.cs",
+              "DocumentMoniker": "E:\\Exchangable App\\Exchangable App\\Controllers\\TestController.cs",
+              "RelativeDocumentMoniker": "Exchangable App\\Controllers\\TestController.cs",
+              "ToolTip": "E:\\Exchangable App\\Exchangable App\\Controllers\\TestController.cs",
+              "RelativeToolTip": "Exchangable App\\Controllers\\TestController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-29T14:42:22.331Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "UserValidation.cs",
+              "DocumentMoniker": "E:\\Exchangable App\\Exchangable App.Application\\Validation\\UserValidation.cs",
+              "RelativeDocumentMoniker": "Exchangable App.Application\\Validation\\UserValidation.cs",
+              "ToolTip": "E:\\Exchangable App\\Exchangable App.Application\\Validation\\UserValidation.cs",
+              "RelativeToolTip": "Exchangable App.Application\\Validation\\UserValidation.cs",
+              "ViewState": "AgIAAAkAAACAmZmZmZkxwBwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-29T14:30:05.321Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ExchangableDbContext.cs",
+              "DocumentMoniker": "E:\\Exchangable App\\Exchangable App.Infrastructure\\persistence\\ExchangableDbContext.cs",
+              "RelativeDocumentMoniker": "Exchangable App.Infrastructure\\persistence\\ExchangableDbContext.cs",
+              "ToolTip": "E:\\Exchangable App\\Exchangable App.Infrastructure\\persistence\\ExchangableDbContext.cs",
+              "RelativeToolTip": "Exchangable App.Infrastructure\\persistence\\ExchangableDbContext.cs",
+              "ViewState": "AgIAAAwAAACAZmZmZmYSwBcAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-29T13:52:21.98Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "IAuthService.cs",
+              "DocumentMoniker": "E:\\Exchangable App\\Exchangable App.Application\\Interfaces\\IAuthService.cs",
+              "RelativeDocumentMoniker": "Exchangable App.Application\\Interfaces\\IAuthService.cs",
+              "ToolTip": "E:\\Exchangable App\\Exchangable App.Application\\Interfaces\\IAuthService.cs",
+              "RelativeToolTip": "Exchangable App.Application\\Interfaces\\IAuthService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-27T12:46:07.804Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AuthService.cs",
+              "DocumentMoniker": "E:\\Exchangable App\\Exchangable App.Infrastructure\\Services\\AuthService.cs",
+              "RelativeDocumentMoniker": "Exchangable App.Infrastructure\\Services\\AuthService.cs",
+              "ToolTip": "E:\\Exchangable App\\Exchangable App.Infrastructure\\Services\\AuthService.cs",
+              "RelativeToolTip": "Exchangable App.Infrastructure\\Services\\AuthService.cs",
+              "ViewState": "AgIAABMAAAAAMzMzMzPzvxgAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-27T12:40:59.692Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ServiceCollectionExtension.cs",
+              "DocumentMoniker": "E:\\Exchangable App\\Exchangable App.Infrastructure\\Extensions\\ServiceCollectionExtension.cs",
+              "RelativeDocumentMoniker": "Exchangable App.Infrastructure\\Extensions\\ServiceCollectionExtension.cs",
+              "ToolTip": "E:\\Exchangable App\\Exchangable App.Infrastructure\\Extensions\\ServiceCollectionExtension.cs",
+              "RelativeToolTip": "Exchangable App.Infrastructure\\Extensions\\ServiceCollectionExtension.cs",
+              "ViewState": "AgIAAB0AAAAAMzMzMzMrwCwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-27T12:33:56.044Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\Exchangable App\\Exchangable App\\Program.cs",
+              "RelativeDocumentMoniker": "Exchangable App\\Program.cs",
+              "ToolTip": "E:\\Exchangable App\\Exchangable App\\Program.cs",
+              "RelativeToolTip": "Exchangable App\\Program.cs",
+              "ViewState": "AgIAAAMAAACAZmZmZmYkwC8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-27T12:29:00.655Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "LoginDto.cs",
+              "DocumentMoniker": "E:\\Exchangable App\\Exchangable App.Application\\DTOs\\LoginDto.cs",
+              "RelativeDocumentMoniker": "Exchangable App.Application\\DTOs\\LoginDto.cs",
+              "ToolTip": "E:\\Exchangable App\\Exchangable App.Application\\DTOs\\LoginDto.cs",
+              "RelativeToolTip": "Exchangable App.Application\\DTOs\\LoginDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-27T12:20:13.965Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "RegisterDto.cs",
+              "DocumentMoniker": "E:\\Exchangable App\\Exchangable App.Application\\DTOs\\RegisterDto.cs",
+              "RelativeDocumentMoniker": "Exchangable App.Application\\DTOs\\RegisterDto.cs",
+              "ToolTip": "E:\\Exchangable App\\Exchangable App.Application\\DTOs\\RegisterDto.cs",
+              "RelativeToolTip": "Exchangable App.Application\\DTOs\\RegisterDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-27T12:19:58.617Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
